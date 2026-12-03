@@ -1,7 +1,7 @@
 <header class="site-header">
   <div class="header-col header-brand">
     <a class="brand-title" href="/">{{ .Site.Title }}</a>
-    <a class="nav-link" href="/projects/">My Projects</a>
+    <a class="nav-link" href="/my-projects/">My Projects</a>
   </div>
 
   <div class="header-col header-links">
@@ -13,8 +13,8 @@
         </svg>
       </a>
       {{ end }}
-      {{ with .Site.Params.medium }}
-      <a href="{{ . }}" target="_blank" rel="noopener noreferrer" aria-label="Medium">
+      {{ with .Site.Params.mastodon }}
+      <a href="{{ . }}" target="_blank" rel="noopener noreferrer me" aria-label="Mastodon">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
           <circle cx="12" cy="12" r="9.5"/>
           <path d="M7.5 15.5V8.5l4.5 5 4.5-5v7" stroke-linecap="round" stroke-linejoin="round"/>
@@ -32,7 +32,7 @@
     </div>
     <p class="projects-prompt">
       Explore my projects and work use<br />
-      <a class="underline-link" href="/projects/">this link</a>
+      <a class="underline-link" href="/my-projects/">this link</a>
     </p>
   </div>
 
