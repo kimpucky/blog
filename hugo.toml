@@ -1,0 +1,20 @@
+baseURL = "https://kimnguyen.nyc/"
+locale = "en-us"
+title = "KIM'S THOUGHTS"
+
+[taxonomies]
+  tag = "tags"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.highlight]
+    style = "github"
+
+[params]
+  headerBio = "I'm Kim. I share my musings here on a variety of topics – including software engineering, systems topics, technology, culture, arts, and NYC."
+  footerBio = "Hello world~ I'm Kim Nguyen. I'm a MS in CS student at Georgia Tech (graduating Dec '23) & a backend engineer at GoDaddy Payments. I did my undergrad at Williams (Math '17, go Ephs!). I love thinking about how to build things well, how to incorporate design thinking into everyday life, and how to make life worth living."
+  linkedin = "https://www.linkedin.com/"
+  medium = "https://medium.com/"
+  email = "hello@kimnguyen.nyc"

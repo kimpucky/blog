@@ -1,0 +1,27 @@
+{{ define "main" }}
+<div class="archive-header">
+  <a class="back-link underline-link" href="/">← All thoughts</a>
+  <h1 class="archive-title">{{ .Title }}</h1>
+</div>
+
+<section class="post-list">
+  {{ range .Pages }}
+  <article class="post-row">
+    <h2 class="post-row-title">
+      <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+    </h2>
+    <div class="post-row-meta">
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2 · 06" }}</time>
+      {{ with .Params.tags }}
+      <div class="post-row-tags">
+        {{- range $i, $tag := . -}}
+          {{- if $i }}, {{ end -}}
+          <a class="underline-link" href="{{ "/tags/" | relLangURL }}{{ $tag | urlize }}/">{{ $tag }}</a>
+        {{- end -}}
+      </div>
+      {{ end }}
+    </div>
+  </article>
+  {{ end }}
+</section>
+{{ end }}

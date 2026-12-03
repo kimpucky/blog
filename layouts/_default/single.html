@@ -1,0 +1,26 @@
+{{ define "main" }}
+<article class="single-post">
+  <header class="single-post-header">
+    <a class="back-link underline-link" href="/">← All thoughts</a>
+    <h1 class="single-post-title">{{ .Title }}</h1>
+    {{ if not .Date.IsZero }}
+    <div class="single-post-meta">
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2 · 06" }}</time>
+      {{ with .Params.tags }}
+      <span class="meta-sep">·</span>
+      <span class="single-post-tags">
+        {{- range $i, $tag := . -}}
+          {{- if $i }}, {{ end -}}
+          <a class="underline-link" href="{{ "/tags/" | relLangURL }}{{ $tag | urlize }}/">{{ $tag }}</a>
+        {{- end -}}
+      </span>
+      {{ end }}
+    </div>
+    {{ end }}
+  </header>
+
+  <div class="prose">
+    {{ .Content }}
+  </div>
+</article>
+{{ end }}
